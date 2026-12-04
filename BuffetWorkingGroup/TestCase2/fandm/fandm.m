@@ -14,17 +14,34 @@ tunnelcolor = 0.65;
 
 %% Read data
 files = {'002_Embraer/01_scaLESv202509/DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
-   '005_LAVA/DPW8-AePW4_UnsteadyForceMoment_LAVA_CRMWBT_HRLES_SA_005.01.dat' ...
-   '007_JAXA/10_FaSTAR_JAXA_HeldenMesh_SA-R-comp-QCR2000_dt0.001/DPW8-AePW4_UnsteadyForceMoment_v5_HeldenMesh_Grid-Level-1.dat'...
-   '007_JAXA/11_FaSTAR_JAXA__HeldenMesh_SA-R-comp-QCR2000_dt0.010/DPW8-AePW4_UnsteadyForceMoment_v5_HeldenMesh.dat'...
-   '007_JAXA/12_FaSTAR_JAXA__Pointwise_SA-R-comp-QCR2000_dt0.001/DPW8-AePW4_UnsteadyForceMoment_v5_Pointwise_Grid-Level-1.dat'...
-   '007_JAXA/13_FaSTAR_JAXA__Pointwise_SA-R-comp-QCR2000_dt0.010/DPW8-AePW4_UnsteadyForceMoment_v5_Pointwise.dat'...
-   '010_Boeing/010_DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
-   '013_Technion_DS/01_PowerFLOW_L1-4-gridV1/DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
-   '013_Technion_DS/02_PowerFLOW_L4-gridV2/DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
-   '021_CREATE_AV/02_URANS/021.02-DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
-   '021_CREATE_AV/03_IDDES/021.03-DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
-   '027_RMIT/05_RSM/DPW8-AePW4_UnsteadyForceMoment_v5.dat'};
+         '005_LAVA/DPW8-AePW4_UnsteadyForceMoment_LAVA_CRMWBT_HRLES_SA_005.01.dat' ...
+         '007_JAXA/10_FaSTAR_JAXA_HeldenMesh_SA-R-comp-QCR2000_dt0.001/DPW8-AePW4_UnsteadyForceMoment_v5_HeldenMesh_Grid-Level-1.dat' ...
+         '007_JAXA/11_FaSTAR_JAXA__HeldenMesh_SA-R-comp-QCR2000_dt0.010/DPW8-AePW4_UnsteadyForceMoment_v5_HeldenMesh.dat' ...
+         '007_JAXA/12_FaSTAR_JAXA__Pointwise_SA-R-comp-QCR2000_dt0.001/DPW8-AePW4_UnsteadyForceMoment_v5_Pointwise_Grid-Level-1.dat' ...
+         '007_JAXA/13_FaSTAR_JAXA__Pointwise_SA-R-comp-QCR2000_dt0.010/DPW8-AePW4_UnsteadyForceMoment_v5_Pointwise.dat' ...
+         '010_Boeing/01_clean/010_DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '010_Boeing/02_trip/010_DPW8-AePW4_UnsteadyForceMoment_v5_trip.dat' ...
+         '013_Technion_DS/01_PowerFLOW_L1-4-gridV1/DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '013_Technion_DS/02_PowerFLOW_L4-gridV2/DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '021_CREATE_AV/02_URANS/021.02-DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '021_CREATE_AV/03_IDDES/021.03-DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '027_RMIT/05_RSM/DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '027_RMIT/06_RSM/DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+         '027_RMIT/07_SBES/DPW8-AePW4_UnsteadyForceMoment_v5.dat'};
+
+
+%files = {'002_Embraer/01_scaLESv202509/DPW8-AePW4_UnsteadyForceMoment_v5.dat' ...
+%   '005_LAVA/DPW8-AePW4_UnsteadyForceMoment_LAVA_CRMWBT_HRLES_SA_005.01.dat' ...
+%   '007_JAXA/10_FaSTAR_JAXA_HeldenMesh_SA-R-comp-QCR2000_dt0.001/DPW8-AePW4_UnsteadyForceMoment_v5_HeldenMesh_Grid-Level-1.dat'...
+%   '007_JAXA/11_FaSTAR_JAXA__HeldenMesh_SA-R-comp-QCR2000_dt0.010/DPW8-AePW4_UnsteadyForceMoment_v5_HeldenMesh.dat'...
+%   '007_JAXA/12_FaSTAR_JAXA__Pointwise_SA-R-comp-QCR2000_dt0.001/DPW8-AePW4_UnsteadyForceMoment_v5_Pointwise_Grid-Level-1.dat'...
+%   '007_JAXA/13_FaSTAR_JAXA__Pointwise_SA-R-comp-QCR2000_dt0.010/DPW8-AePW4_UnsteadyForceMoment_v5_Pointwise.dat'...
+%   '010_Boeing/010_DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
+%   '013_Technion_DS/01_PowerFLOW_L1-4-gridV1/DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
+%   '013_Technion_DS/02_PowerFLOW_L4-gridV2/DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
+%   '021_CREATE_AV/02_URANS/021.02-DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
+%   '021_CREATE_AV/03_IDDES/021.03-DPW8-AePW4_UnsteadyForceMoment_v5.dat'...
+%   '027_RMIT/05_RSM/DPW8-AePW4_UnsteadyForceMoment_v5.dat'};
 
 count = 0;
 for ii = 1:length(files)
@@ -34,7 +51,7 @@ for ii = 1:length(files)
    
    % Display aux data for my future mining
    fields = fieldnames(datanow.auxdata);
-   %fprintf('\n\ndata(%i)\n',ii);
+   fprintf('\n\ndata(%i)\n',ii);
    for jj = 1:length(fields)
       field = fields{jj};
       %fprintf('   %-20s%s\n',field,datanow.auxdata.(field));
@@ -113,12 +130,13 @@ tunnel.cdinteresting = tunnel.cd(tunnelinds);
 tunnel.cminteresting = tunnel.cm(tunnelinds);
 
 clc
+fprintf('Data files  successfully read\n');
 
 
 %% Mine plot styles and store in the alldata structure array
 raw = importdata('../README.linestyles');
 count = 0;
-for ii = 3:16
+for ii = 3:18
    count = count + 1;
    
    now = raw{ii,:};
@@ -144,7 +162,8 @@ for ii = 3:16
       case 'fuschia'
          styles(count).scheme.color = [255,26,184]/255;  % Fuschia
       otherwise
-         error('Problem')
+         error('Scheme color problem')
+         
    end
    
    styles(count).scheme.shapename = lower(parts{5});
@@ -161,8 +180,12 @@ for ii = 3:16
          styles(count).scheme.shape = '-d';
       case '<'
          styles(count).scheme.shape = '-<';
+      case '>'
+         styles(count).scheme.shape = '->';
+      case 'v'
+         styles(count).scheme.shape = '-v';
       otherwise
-         error('Problem')
+         error('Scheme shape problem')
    end % Scheme shape name
 
    % Grid info
@@ -184,7 +207,7 @@ for ii = 3:16
       case 'fuschia'
          styles(count).grid.color = [255,26,184]/255;  % Fuschia
       otherwise
-         error('Problem')
+         error('Grid color problem')
    end
    
    styles(count).grid.shapename = lower(parts{9});
@@ -201,8 +224,12 @@ for ii = 3:16
          styles(count).grid.shape = '-d';
       case '<'
          styles(count).grid.shape = '-<';
+      case '>'
+         styles(count).grid.shape = '->';
+      case 'v'
+         styles(count).grid.shape = '-v';
       otherwise
-         error('Problem')
+         error('Grid shape problem')
    end % Grid shape name
    
    % Turbulence model info
@@ -224,7 +251,7 @@ for ii = 3:16
       case 'fuschia'
          styles(count).turb.color = [255,26,184]/255;  % Fuschia
       otherwise
-         error('Problem')
+         error('Turbulence color problem')
    end
    
    styles(count).turb.shapename = lower(parts{13});
@@ -242,18 +269,19 @@ for ii = 3:16
       case '<'
          styles(count).turb.shape = '-<';
       otherwise
-         error('Problem')
+         error('Turbulence shape problem')
    end % Turbulence model shape name
 end % Each line in the data file
+fprintf('Line styles successfully read\n');
 
 
 %% Mine the data files for key information
 a{1} = []; a{2} = []; a{4} = []; a{5} = [];
 g{1} = []; g{2} = []; g{3} = []; g{4} = []; g{5} = []; g{6} = []; g999 = [];
 
-rans = []; urans = []; hrles = []; wmles = 0;
-saneg = []; sarc = []; dynamic = []; lbm = []; sst = []; rsm = [];
-helden = []; multiblock = []; voroni = []; cartesian = []; cadence = [];
+rans   = []; urans = [];      hrles = [];    wmles = 0;
+saneg  = []; sarc = [];       dynamic = [];  lbm = [];       sst = [];     rsm = [];    kw = [];
+helden = []; multiblock = []; voroni = [];   cartesian = []; cadence = []; custom = [];
 
 for ii = 1:length(alldata)
    % Alpha or Grid Sweep?
@@ -276,6 +304,10 @@ for ii = 1:length(alldata)
          sarc = [sarc ii];
       case 'sst'
          sst = [sst ii];
+      case 'k-o'
+         kw  = [kw ii];
+      otherwise
+         error('Turb model error')
    end
    
    switch schemetext
@@ -285,10 +317,14 @@ for ii = 1:length(alldata)
          lbm = [lbm ii];
       case 'lav'%a-hrles model
          hrles = [hrles ii];
+      case 'sbe'%s-hrles model
+         hrles = [hrles ii];
       case 'ura'%ns
          urans = [urans ii];
       case 'wml'%es
          wmles = [wmles ii];
+      otherwise
+         error('Scheme error')
    end
    
    switch gridtext
@@ -302,8 +338,11 @@ for ii = 1:length(alldata)
          cartesian = [cartesian ii];
       case 'cad'%ence
          cadence = [cadence ii];
+      case 'cus'%tom
+         custom  = [custom ii];
+      otherwise
+         error('Grid text error')
    end
-   
    
    % What kind of zone is it? Constant alpha or constant grid?
    parts = strsplit(alldata(ii).title,' ');
@@ -337,8 +376,10 @@ for ii = 1:length(alldata)
                alldata(ii).sweep.metric = 5.89;
                alldata(ii).constantalpha.color = [0,170,0]/255;
                alldata(ii).constantalpha.shape = '-s';
+            otherwise
+               error('Oops')
          end % Switch alpha
-
+      
       case 'grid'
          gridlevel = parts{4};
          switch gridlevel

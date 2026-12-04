@@ -52,7 +52,10 @@ legendtext = {};
 legendcounter = 0;
 for ii = 1:length(datasets)
    idx = datasets(ii);
-   
+%   clc
+%   ii
+%   idx
+%   style
    lineColor = alldata(idx).(style).color;
    lineShape = alldata(idx).(style).shape;
    
