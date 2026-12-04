@@ -6,8 +6,8 @@ Submission  | Scheme                           | Grid                           
 007.11      | URANS            Red p           | Helden                 Red p           | SA-RC-QCR            Red p           |
 007.12      | URANS            Red h           | Cadence                Green Circle    | SA-RC-QCR            Red h           |
 007.13      | URANS            Red Square      | Cadence                Green p         | SA-RC-QCR            Red Square      |
-010.01      | WMLES            Gold Circle     | CustomVoroni           Brown p         | DynamicSmagorinsky   Gold Circle     |
-010.02      | WMLES            Gold p          | CustomVoroni           Brown Circle    | DynamicSmagorinsky   Gold p          |
+010.01      | WMLES            Gold p          | CustomVoroni           Brown p         | DynamicSmagorinsky   Gold Circle     |
+010.02      | WMLES            Gold h          | CustomVoroni           Brown Circle    | DynamicSmagorinsky   Gold p          |
 013.01      | LatticeBoltzman  Green Circle    | CustomCartesian        Lavender Circle | ke-LBM               Green Circle    |
 013.02      | LatticeBoltzman  Green p         | CustomCartesian        Lavender p      | ke-LBM               Green p         |
 021.02      | URANS            Red diamond     | Cadence                Green h         | SST                  Brown Circle    |
